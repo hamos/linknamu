@@ -6,14 +6,14 @@ export type ProfileLink = {
 };
 
 export const profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브 코더",
-  // public/ 폴더 기준 경로
-  image: "/profile-placeholder.svg",
+  name: "이키위",
+  bio: "개발자 지망생 키위🥝",
+  // 외부 이미지 URL 또는 public/ 폴더 기준 경로
+  image: "/profile-kiwi.svg",
 };
 
 export const links: ProfileLink[] = [
-  { title: "블로그", url: "https://example.com/blog" },
-  { title: "인스타그램", url: "https://example.com/instagram" },
-  { title: "GitHub", url: "https://example.com/github" },
+  { title: "🐙 깃허브", url: "https://github.com" },
+  { title: "📝 블로그", url: "https://www.naver.com" },
+  { title: "🎬 유튜브", url: "https://www.youtube.com" },
 ];
