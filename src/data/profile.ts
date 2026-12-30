@@ -13,7 +13,7 @@ export const profile = {
 };
 
 export const links: ProfileLink[] = [
-  { title: "🐙 깃허브", url: "https://github.com" },
+  { title: "🐙 깃허브", url: "https://github.com/hamos" },
   { title: "📝 블로그", url: "https://www.naver.com" },
   { title: "🎬 유튜브", url: "https://www.youtube.com" },
 ];
